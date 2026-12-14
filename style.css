@@ -1,0 +1,553 @@
+
+/* GENERAL */
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f8f8f3;
+    color: #30352e;
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* HERO SECTION */
+.hero {
+    position: relative;
+    min-height: 620px;
+    margin: 25px auto;
+    width: 94%;
+    max-width: 1500px;
+    border-radius: 22px;
+    overflow: hidden;
+
+    background:
+        linear-gradient(
+            rgba(19, 43, 30, 0.42),
+            rgba(19, 43, 30, 0.55)
+        ),
+        url("background.jpg")
+        center / cover no-repeat;
+
+    color: white;
+}
+
+/* NAVIGATION */
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 25px 45px;
+}
+
+.logo {
+    font-size: 30px;
+    font-weight: bold;
+    color: white;
+    letter-spacing: -2px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #e1c76d;
+}
+
+.nav-button {
+    background: white;
+    color: #303b2d;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-button:hover,
+.button-light:hover {
+    background: #e7dfc3;
+}
+
+/* HERO TEXT */
+.hero-content {
+    text-align: center;
+    max-width: 720px;
+    margin: 105px auto 90px;
+    padding: 0 25px;
+}
+
+.eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.hero-content h1 {
+    font-size: clamp(40px, 6vw, 68px);
+    line-height: 1.12;
+    margin: 0 0 20px;
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+
+.hero-content h1 em,
+.section h2 em,
+.wellness-heading h2 em {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+.hero-description {
+    font-size: 14px;
+    max-width: 490px;
+    margin: 0 auto 25px;
+    color: #f0f0e8;
+}
+
+/* HERO BUTTONS */
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.button-light,
+.button-outline {
+    padding: 12px 23px;
+    border-radius: 30px;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.button-light {
+    background: white;
+    color: #303b2d;
+}
+
+.button-outline {
+    border: 1px solid rgba(255,255,255,0.7);
+    color: white;
+}
+
+.button-outline:hover {
+    background: rgba(255,255,255,0.18);
+}
+
+/* HERO BOTTOM TEXT */
+.hero-bottom {
+    position: absolute;
+    bottom: 20px;
+    left: 35px;
+    right: 35px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: rgba(255,255,255,0.8);
+}
+
+/* GENERAL SECTIONS */
+.section {
+    max-width: 1120px;
+    margin: 100px auto;
+    padding: 0 35px;
+}
+
+.section h2,
+.wellness-heading h2 {
+    color: #283e30;
+    font-size: clamp(30px, 4vw, 43px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.green-text {
+    color: #708b68;
+}
+
+/* INTRODUCTION */
+.intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.intro-text h2 {
+    font-size: 43px;
+    line-height: 1.2;
+    color: #283e30;
+}
+
+.intro-text p:not(.eyebrow) {
+    color: #73796f;
+    font-size: 14px;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: #4e7051;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.intro-image img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 16px;
+}
+
+/* SECTION HEADINGS */
+.section-heading {
+    max-width: 650px;
+    margin-bottom: 40px;
+}
+
+.section-heading > p:not(.eyebrow) {
+    color: #777d73;
+    font-size: 14px;
+}
+
+/* EMERGENCY GUIDES */
+.emergency-section {
+    margin-top: 120px;
+}
+
+.guide-list {
+    border-top: 1px solid #dedfd7;
+}
+
+details {
+    border-bottom: 1px solid #dedfd7;
+    padding: 23px 5px;
+}
+
+summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    color: #344b38;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}
+
+summary::after {
+    content: "+";
+    margin-left: auto;
+    font-size: 22px;
+    font-weight: normal;
+}
+
+details[open] summary::after {
+    content: "−";
+}
+
+summary span {
+    color: #9a9e86;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.guide-content {
+    padding: 15px 35px 0;
+    color: #6d756b;
+    font-size: 14px;
+}
+
+.guide-content li {
+    margin-bottom: 8px;
+}
+
+.disclaimer {
+    color: #898d84;
+    font-size: 11px;
+    margin-top: 25px;
+}
+
+/* WELLNESS SECTION */
+.wellness-section {
+    background: #e9eee5;
+    padding: 85px 6%;
+}
+
+.wellness-heading {
+    max-width: 650px;
+    margin: 0 auto 45px;
+    text-align: center;
+}
+
+.wellness-heading h2 {
+    color: #2c4533;
+}
+
+.wellness-heading > p:not(.eyebrow) {
+    color: #727c70;
+    font-size: 14px;
+}
+
+.wellness-grid {
+    max-width: 1120px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.wellness-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.wellness-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-text {
+    padding: 22px;
+}
+
+.card-number {
+    color: #849477;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    font-weight: bold;
+}
+
+.card-text h3 {
+    color: #354c39;
+    font-size: 20px;
+    margin: 8px 0;
+}
+
+.card-text p:last-child {
+    color: #777d73;
+    font-size: 13px;
+}
+
+/* EMERGENCY CONTACTS */
+.contacts-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+    background: #283d30;
+    color: white;
+    padding: 55px;
+    border-radius: 18px;
+    max-width: 1120px;
+}
+
+.contact-text h2 {
+    color: white;
+}
+
+.contact-text p:not(.eyebrow) {
+    color: #d1d9cc;
+    font-size: 14px;
+}
+
+.contact-numbers {
+    background: rgba(255,255,255,0.07);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 0;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+.contact-item p {
+    color: #cbd4c5;
+    font-size: 9px;
+    letter-spacing: 1px;
+}
+
+.contact-item h3 {
+    color: white;
+    font-size: 30px;
+    margin: 0;
+}
+
+.contact-item a {
+    background: #e0c46a;
+    color: #283d30;
+    padding: 8px 15px;
+    border-radius: 25px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.school-contacts {
+    margin-top: 25px;
+}
+
+.school-contacts h3 {
+    color: #e0c46a;
+    font-size: 15px;
+}
+
+.school-contacts p {
+    color: #e2e6dc;
+    font-size: 12px;
+}
+
+/* VIDEO RESOURCES */
+.resource-list {
+    border-top: 1px solid #dedfd7;
+}
+
+.resource-list a {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 22px 5px;
+    border-bottom: 1px solid #dedfd7;
+    transition: 0.3s;
+}
+
+.resource-list a:hover {
+    padding-left: 15px;
+    background: #f0f1e9;
+}
+
+.resource-list a > span:first-child {
+    color: #929b82;
+    font-size: 12px;
+}
+
+.resource-list h3 {
+    color: #344b38;
+    font-size: 16px;
+    margin: 0;
+}
+
+.resource-list p {
+    color: #858a80;
+    font-size: 12px;
+    margin: 3px 0 0;
+}
+
+.resource-arrow {
+    margin-left: auto;
+    color: #708b68;
+    font-size: 20px;
+}
+
+/* FOOTER */
+footer {
+    background: #253a2c;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.footer-logo {
+    color: #e0c46a;
+    font-size: 24px;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+footer p {
+    font-size: 12px;
+    color: #d3dbd0;
+}
+
+footer .copyright {
+    margin-top: 25px;
+    font-size: 10px;
+    color: #aab7a8;
+}
+
+/* MOBILE RESPONSIVENESS */
+@media (max-width: 750px) {
+
+    .hero {
+        width: 96%;
+        min-height: 590px;
+        margin: 10px auto;
+    }
+
+    .navbar {
+        padding: 20px;
+        flex-wrap: wrap;
+    }
+
+    .nav-links {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 15px;
+        margin-top: 18px;
+    }
+
+    .nav-links a {
+        font-size: 11px;
+    }
+
+    .hero-content {
+        margin-top: 100px;
+    }
+
+    .hero-bottom {
+        left: 15px;
+        right: 15px;
+        font-size: 7px;
+    }
+
+    .intro {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .wellness-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contacts-section {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        padding: 30px 22px;
+    }
+
+    .section {
+        padding-left: 22px;
+        padding-right: 22px;
+        margin: 70px auto;
+    }
+}
